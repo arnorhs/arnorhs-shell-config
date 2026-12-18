@@ -70,3 +70,11 @@ port_list () {
 jwtdecode() {
   sed 's/\./\n/g' <<< $(cut -d. -f1,2 <<< $1) | base64 --decode
 }
+
+p() {
+  if [ $# -eq 0 ]; then
+    jq .scripts package.json
+  else
+    jq "$@" package.json
+  fi
+}

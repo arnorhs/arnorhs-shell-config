@@ -137,6 +137,7 @@ for a normal `grep` for instance.
   kill it - port is first argument
 - `port_list` - list processes listening to a particular port - port is first argument
 - `jwtdecode` - decode first argument as a jwt token
+- `p` - query `package.json` with `jq` (defaults to `.scripts`, e.g. `p`, `p .version`, `p -r .name`)
 
 ### [vimrc](.vimrc)
 
